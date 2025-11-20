@@ -1,0 +1,53 @@
+<div class="main-container">
+  <!-- Header Component -->
+  <app-header 
+    [companyName]="'MULTISERVICIOS ARIANA'"
+    [userName]="'Juan Carlos'"
+    [userRole]="'Administrador'">
+  </app-header>
+
+  <!-- Main Content -->
+  <div class="content">
+    <div class="menu-grid">
+      <!-- Registro -->
+      <div class="menu-item" (click)="navigateTo('registro')">
+        <div class="menu-icon">
+          <i class="fas fa-file-alt"></i>
+        </div>
+        <span class="menu-label">Registro</span>
+      </div>
+
+      <!-- Seguimiento -->
+      <div class="menu-item" (click)="navigateTo('seguimiento')">
+        <div class="menu-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <span class="menu-label">Seguimiento</span>
+      </div>
+
+      <!-- Alertas -->
+      <div class="menu-item" (click)="navigateTo('alertas')">
+        <div class="menu-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <span class="menu-label">Alertas</span>
+      </div>
+
+      <!-- Personal -->
+      <div class="menu-item" (click)="navigateTo('personal')">
+        <div class="menu-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <span class="menu-label">Personal</span>
+      </div>
+
+      <!-- Dashboard -->
+      <div class="menu-item" (click)="navigateTo('dashboard')">
+        <div class="menu-icon">
+          <i class="fas fa-tachometer-alt"></i>
+        </div>
+        <span class="menu-label">Dashboard</span>
+      </div>
+    </div>
+  </div>
+</div>
